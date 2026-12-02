@@ -1,0 +1,149 @@
+NOME: Rui Pereira
+NMEC: 139766
+
+TAREFA INICIAL - PREPARAÇÃO DA PROVA
+
+terminal:
+ls -la >
+
+2 11:10 .
+drwxr-xrwx+ 5 codespace root 4096 Dec  2 11:10 ..
+drwxrwxrwx+ 8 codespace root 4096 Dec  2 11:12 .git
+-rw-rw-rw-  1 codespace root   40 Dec  2 11:10 README.md <
+
+cat README.md >
+
+# LABINFO-04-26-27
+Teste 04 - 2026/2027 <
+
+
+1-ª TAREFA - IDENTIFICAÇÃO NO REPOSITÓRIO
+
+identificação.txt:
+Rui Miguel da Cruz Marques Pereira
+139766.
+
+terminal:
+
+git init >
+
+Reinitialized existing Git repository in /workspaces/LABINFO-04-26-27/.git/
+<
+
+git add . >
+<
+
+git status >
+
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   identificacao.txt 
+<
+
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação" >
+
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+[main bd2d17e] Tarefa 1: adiciona o ficheiro de identificação
+ 1 file changed, 2 insertions(+)
+ create mode 100644 identificacao.txt 
+ <
+
+ git push -u origin main >
+
+ git push -u origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 359 bytes | 359.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Ruimcm/LABINFO-04-26-27
+   d1fd01b..bd2d17e  main -> main
+branch 'main' set up to track 'origin/main'. 
+<
+
+
+2º TAREFA
+
+script.js:
+//ficheiro de script.
+
+terminal:
+
+history > cmdsTarefa2.txt >
+<
+
+git add .>
+<
+
+git status >
+<
+
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+
+git push -u origin main
+
+
+3º TAREFA
+
+bash:
+
+cd ~/Desktop >
+<
+
+ls >
+<
+
+cd LABINFO-04-26-27 >
+<
+
+code . >
+<
+
+git add index.html >
+<
+
+git commit -m "3º tarefa concluída" >
+<
+
+git push -u origin main >
+<
+
+4º TAREFA
+
+bash:
+
+git add index.html >
+<
+
+git commit -m "4ª tarefa">
+<
+
+git push -u origin main >
+<
+
+5º TAREFA
+
+bash:
+
+git add index.html >
+<
+
+git commit -m "5ª tarefa">
+<
+
+git push -u origin main >
+<
+
+6ª TAREFA
+
+bash:
+
+pwd >
+<
+
+explorer . >
+<
