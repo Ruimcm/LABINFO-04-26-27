@@ -1,0 +1,10 @@
+    1  LS
+    2  ls
+    3  ls -la
+    4  cat README.md
+    5  git init
+    6  git add .
+    7  git status
+    8  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    9  git push -u origin main
+   10  history > cmdsTarefa2.txt
